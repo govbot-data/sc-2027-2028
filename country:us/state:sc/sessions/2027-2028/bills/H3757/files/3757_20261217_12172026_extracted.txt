@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/17/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3757STATUS INFORMATIONGeneral BillSponsors: Rep. BowersDocument Path: LC-0136DG27.docxPrefiled in the House on December 17, 2026Summary: AnnexationHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page numberView the latest legislative information at the websiteVERSIONS OF THIS BILL12/17/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 4-9-125 SO AS TO PROVIDE THAT A COUNTY COUNCIL MAY, BY ORDINANCE, PROHIBIT ANNEXATION WITHIN THE COUNTY BY MUNICIPALITIES OR ANY OTHER POLITICAL SUBDIVISION OF THE STATE, UNTIL A COMPREHENSIVE INFRASTRUCTURE IMPACT STUDY AND MITIGATION PLAN HAS BEEN COMPLETED AND APPROVED BY THE COUNTY COUNCIL. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Article 1, Chapter 9, Title 4 of the S.C. Code is amended by adding: Section 4‑9‑125. A county governing body may adopt an ordinance prohibiting annexation within the county by a municipality until a comprehensive infrastructure impact study and mitigation plan has been submitted to and approved by the county governing body. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑
