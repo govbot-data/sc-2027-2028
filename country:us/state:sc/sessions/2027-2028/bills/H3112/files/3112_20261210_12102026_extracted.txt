@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3112STATUS INFORMATIONGeneral BillSponsors: Rep. C. MitchellDocument Path: LC-0081DG27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on Ways and MeansSummary: Statement of Economic InterestsHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on Ways and MeansView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 8‑13‑1357 SO AS TO REQUIRE A CANDIDATE FOR PUBLIC OFFICE TO FILE PROOF OF CURRENT COMPLIANCE WITH ALL STATE AND FEDERAL INCOME TAX FILING REQUIREMENTS AT THE SAME TIME THE CANDIDATE FILES HIS STATEMENT OF ECONOMIC INTERESTS. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Article 13, Chapter 13, Title 8 of the S.C. Code is amended by adding: Section 8‑13‑1357. In addition to all other requirements of this chapter, a candidate for public office must file proof of current compliance with all state and federal income tax filing requirements at the same time the candidate files his statement of economic interests pursuant to Section 8‑13‑1356. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑

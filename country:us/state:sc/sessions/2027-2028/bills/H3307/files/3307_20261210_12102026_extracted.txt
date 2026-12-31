@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3307STATUS INFORMATIONGeneral BillSponsors: Rep. J.T. BrooksDocument Path: LC-0131WAB27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on Education and Public WorksSummary: K-12 Health InstructionHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on Education and Public WorksView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 59‑32‑30, RELATING TO THE COMPREHENSIVE HEALTH EDUCATION PROGRAM, SO AS TO REVISE THE REQUIRED AMOUNT OF TIME FOR INSTRUCTION IN ELEMENTARY AND MIDDLE SCHOOLS. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Section 59‑32‑30(C) of the S.C. Code is amended to read: (C) The time required for health instruction for students in kindergarten through eighth grade must not be reduced below the level required during the 1986‑87 school yearexceed two‑hundred‑seventy contact hours for each school year, whether part of an existing course or as a special course. Health instruction for students in grades nine through twelve may be given either as part of an existing course or as a special course and must occur once per each academic calendar year. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑

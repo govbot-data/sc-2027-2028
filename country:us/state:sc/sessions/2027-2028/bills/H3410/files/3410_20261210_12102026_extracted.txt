@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3410STATUS INFORMATIONGeneral BillSponsors: Rep. PopeDocument Path: LC-0007VR27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on Medical, Military, Public and Municipal AffairsSummary: Public Swimming PoolsHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on Medical, Military, Public and Municipal AffairsView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 44‑55‑2400 SO AS TO REQUIRE PUBLIC SWIMMING POOLS TO PROVIDE AUTOMATED EXTERNAL DEFIBRILLATORS; AND FOR OTHER PURPOSES. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Article 23, Chapter 55, Title 44 of the S.C. Code is amended by adding: Section 44‑55‑2400.  (A) As a condition of obtaining and maintaining an operating permit, every public swimming pool, as defined in Regulation 61‑51, shall provide an automated external defibrillator (AED). The AED must be located in a visible location that is in close proximity to the public swimming pool and there must be included with the AED instructions for safe operation of the device, performing CPR, and contacting emergency medical services. (B) For a public swimming pool required or choosing to provide lifeguard coverage, lifeguards must be trained to recognize sudden cardiac arrest, operate an AED, and perform CPR until emergency medical services arrive. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑

@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3358STATUS INFORMATIONGeneral BillSponsors: Rep. McDanielDocument Path: LC-0174VR27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on Medical, Military, Public and Municipal AffairsSummary: HospitalsHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on Medical, Military, Public and Municipal AffairsView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 44‑7‑3445 SO AS TO REQUIRE HOSPITAL ATTENDING PHYSICIANS TO CONSULT WITH ANY SPECIALIST PHYSICIAN TREATING A PATIENT UPON THE REQUEST OF THE PATIENT OR THE PATIENT’S FAMILY OR OTHER AUTHORIZED HEALTHCARE DECISION MAKER. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Article 27, Chapter 7, Title 44 of the S.C. Code is amended by adding: Section 44‑7‑3445. Hospital attending physicians must consult with any specialist physician treating a patient upon the request of the patient, the patient’s family, or any other person authorized to make healthcare decisions on behalf of the patient. For purposes of this section, a “specialist physician” means a physician with additional training regarding a specific area of medicine or group of patients, such as cardiology, nephrology, or geriatrics. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑

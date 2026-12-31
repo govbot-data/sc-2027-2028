@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/15/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterS. 178STATUS INFORMATIONGeneral BillSponsors: Senators Elliott and KimbrellDocument Path: SR-0023KM27.docxPrefiled in the Senate on December 15, 2026Currently residing in the Senate Committee on TransportationSummary: Disabled Veteran License PlatesHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/15/2026SenatePrefiled12/15/2026SenateReferred to Committee on TransportationView the latest legislative information at the websiteVERSIONS OF THIS BILL12/15/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 56‑3‑14940, RELATING TO SPECIAL LICENSE PLATES REFLECTIVE OF A SERVICE‑CONNECTED DISABILITY SO AS TO RESTORE THE EXEMPTION TO PAYING FOR METERED OR TIMED PARKING PLACES TO PEOPLE WHO ARE ISSUED DISABLED VETERANS LICENSE PLATES. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Section 56‑3‑14940 of the S.C. Code is amended by adding: (E) A person issued a license plate pursuant to the provisions of subsection (A), may park in metered or timed parking spaces without being subject to parking fees or fines. This subsection has no application to those areas or during those times in which the stopping, parking, or standing of all vehicles is prohibited or which are reserved for special types of vehicles. In order to qualify for the exemption provided for in this subsection, a vehicle must display a distinguishing license plate issued by the department for vehicles registered to recipients with a qualifying service‑connected disability. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑

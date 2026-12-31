@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/15/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterS. 158STATUS INFORMATIONGeneral BillSponsors: Senators Devine and ReichenbachDocument Path: LC-0133DG27.docxPrefiled in the Senate on December 15, 2026Currently residing in the Senate Committee on FinanceSummary: Sales tax exemptionHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/15/2026SenatePrefiled12/15/2026SenateReferred to Committee on FinanceView the latest legislative information at the websiteVERSIONS OF THIS BILL12/15/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 12-36-2120, RELATING TO EXEMPTIONS FROM THE SALES TAX, SO AS TO PROVIDE EXEMPTIONS FOR BABY FORMULA, BABY FOOD, AND DIAPERS. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Section 12‑36‑2120 of the S.C. Code is amended by adding: (85) baby formula and baby food, which includes, but is not limited to, food purees, puffs, teether crackers, puree pouches, and other food intended for sale for children under thirty‑six months of age. Notwithstanding any other provision of law, the exemption allowed by this item is exempt from any local sales tax imposition; (86) diapers for babies, children, and adults. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑
