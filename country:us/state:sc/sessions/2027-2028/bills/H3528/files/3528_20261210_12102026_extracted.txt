@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3528STATUS INFORMATIONGeneral BillSponsors: Rep. RobbinsDocument Path: LC-0161VR27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on JudiciarySummary: VisitationHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on JudiciaryView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 63‑17‑20, RELATING IN PART TO AN UNMARRIED FATHER’S VISITATION RIGHTS, SO AS TO REQUIRE THE COURT TO AWARD VISITATION TO THE FATHER IF PATERNITY IS ACKNOWLEDGED OR ADJUDICATED, WITH EXCEPTIONS. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Section 63‑17‑20(B) of the S.C. Code is amended to read: (B) Unless the court orders otherwise, the custody of an illegitimate child is solely in the natural mother unless the mother has relinquished her rights to the child. If paternity has been acknowledged or adjudicated, the father may petition the court for rights of visitation or custody in a proceeding before the court apart from an action to establish paternity the court must award visitation to the father. The frequency, duration, and any other conditions or stipulations regarding the terms of visitation must be set forth in a court order. Within ten days of the order awarding visitation to the father, the mother may file a motion to reconsider along with an affidavit objecting to the award of visitation on the basis that the parent is unfit and poses a risk to the health, safety, and well‑being of the child. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑

@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/15/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterS. 125STATUS INFORMATIONGeneral BillSponsors: Senator RiceDocument Path: LC-0129WAB27.docxPrefiled in the Senate on December 15, 2026Currently residing in the Senate Committee on JudiciarySummary: Public Library StaffHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/15/2026SenatePrefiled12/15/2026SenateReferred to Committee on JudiciaryView the latest legislative information at the websiteVERSIONS OF THIS BILL12/15/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 4‑9‑36, RELATING TO DUTIES OF COUNTY PUBLIC LIBRARY BOARDS OF TRUSTEES, SO AS TO REVISE QUALIFICATION AND CREDENTIAL REQUIREMENTS FOR CHIEF LIBRARIANS AND OTHER LIBRARY STAFF. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Section 4‑9‑36(1) of the S.C. Code is amended to read: (1) Employ a chief librarian whose qualifications and credentials shall meet the certification requirements of the State Library Board, and who shall be responsible to the county library board for the administration of the program and the selection of library staff members required to carry out the functions of the library system. A county library board may not require or express a preference that a chief librarian, library director, or library employee: (a) be certified by the American Library Association, or its successor organization; or (b) have a master’s degree from a program certified by the American Library Association, or its successor organization. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑

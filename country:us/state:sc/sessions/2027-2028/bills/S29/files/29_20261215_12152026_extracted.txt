@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/15/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterS. 29STATUS INFORMATIONGeneral BillSponsors: Senator HuttoDocument Path: SMIN-0009MW27.docxPrefiled in the Senate on December 15, 2026Currently residing in the Senate Committee on JudiciarySummary: Update CWP Resident DefinitionHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/15/2026SenatePrefiled12/15/2026SenateReferred to Committee on JudiciaryView the latest legislative information at the websiteVERSIONS OF THIS BILL12/15/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 23‑31‑210, RELATING TO DEFINITIONS PERTAINING TO CONCEALED WEAPON PERMITS, SO AS TO AMEND THE DEFINITION OF RESIDENT. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Section 23‑31‑210(1) of the S.C. Code is amended to read: (1) “Resident” means an individual who is present in South Carolina with the intention of making a permanent home in South Carolina or military personnel on permanent change of station orders.  Resident shall expressly include all persons authorized by the United States Department of Justice, the United States Citizenship and Immigration Service, or the United States Department of State to live, work, or study in the United States on a temporary or permanent basis. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑

@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3182STATUS INFORMATIONGeneral BillSponsors: Rep. McDanielDocument Path: LC-0120DG27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on Ways and MeansSummary: Food and drink purchasesHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on Ways and MeansView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 11‑9‑150 SO AS TO PROHIBIT THE EXPENDITURE OF FUNDS APPROPRIATED OR AUTHORIZED BY THE GENERAL ASSEMBLY TO PURCHASE FOOD OR DRINK PRODUCTS UNLESS THE PRODUCTS ARE ELIGIBLE FOR PURCHASE USING SNAP BENEFITS. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Article 1, Chapter 9, Title 11 of the S.C. Code is amended by adding: Section 11‑9‑150.  Notwithstanding any other provision of law, no funds appropriated or authorized by the General Assembly to any state agency, department, or institution may be used to purchase food or drink products unless such food and drink products are eligible for purchase using Supplemental Nutrition Assistance Program (SNAP) benefits. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑
