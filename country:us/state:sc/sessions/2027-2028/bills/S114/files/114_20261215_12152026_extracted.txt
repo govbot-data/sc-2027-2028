@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/15/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterS. 114STATUS INFORMATIONGeneral BillSponsors: Senator GoldfinchDocument Path: SR-0056KM27.docxPrefiled in the Senate on December 15, 2026Currently residing in the Senate Committee on TransportationSummary: Combat-Related Disabled Veterans License PlatesHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/15/2026SenatePrefiled12/15/2026SenateReferred to Committee on TransportationView the latest legislative information at the websiteVERSIONS OF THIS BILL12/15/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 56‑3‑14970, RELATING TO SPECIAL LICENSE PLATES REFLECTIVE OF MILITARY SERVICE, SO AS TO PROVIDE THAT COMBAT‑RELATED DISABLED VETERAN LICENSE PLATES ARE EXEMPT FROM REGISTRATION FEES. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Section 56‑3‑14970(A)(3) of the S.C. Code is amended to read: (3) Combat‑Related Disabled Veteran‑the registrant must have a combat‑related disability as evidenced by a letter from the U.S. Department of Veterans Affairs defining a combat and operations‑related disability. License plates issued pursuant to this item are exempt from the regular motor vehicle registration fee contained in Article 5, Chapter 3, Title 56. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑

@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3535STATUS INFORMATIONGeneral BillSponsors: Rep. GarvinDocument Path: LC-0142VR27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on JudiciarySummary: Foster CareHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on JudiciaryView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 63‑7‑2410 SO AS TO REQUIRE THE DEPARTMENT OF SOCIAL SERVICES TO COLLECT INFORMATION ABOUT OUTCOMES OF YOUTH WHO HAVE AGED OUT OF FOSTER CARE AND FOR OTHER PURPOSES. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Article 5, Chapter 7, Title 63 of the S.C. Code is amended by adding: Section 63‑7‑2410. The Department of Social Services shall collect information about the outcomes of youth who have aged out of foster care and provide a report annually to the General Assembly that sets forth the outcomes and analyzes the data. If the department is required to collect and submit similar information to the Children’s Bureau or another federal agency, the department may provide the information collected for the federal government to the General Assembly to comply with the requirements of this provision. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑

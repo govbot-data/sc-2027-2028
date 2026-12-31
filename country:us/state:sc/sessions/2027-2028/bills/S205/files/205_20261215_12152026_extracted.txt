@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/15/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterS. 205STATUS INFORMATIONGeneral BillSponsors: Senator LeberDocument Path: LC-0039SA27.docxPrefiled in the Senate on December 15, 2026Currently residing in the Senate Committee on JudiciarySummary: Political signsHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/15/2026SenatePrefiled12/15/2026SenateReferred to Committee on JudiciaryView the latest legislative information at the websiteVERSIONS OF THIS BILL12/15/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 6-29-720, RELATING TO ZONING DISTRICTS’ REGULATIONS, SO AS TO PROVIDE THAT THE GOVERNING BODY OF MUNICIPALITIES OR COUNTIES MAY NOT ENACT ORDINANCES THAT REGULATE CERTAIN POLITICAL SIGNS. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Section 6‑29‑720 of the S.C. Code is amended by adding: (D) The governing body of a municipality or county may not enact an ordinance to regulate the placement of political signs that are located on private property. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑
