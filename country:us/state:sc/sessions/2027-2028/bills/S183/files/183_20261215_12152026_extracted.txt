@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/15/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterS. 183STATUS INFORMATIONGeneral BillSponsors: Senator LeberDocument Path: LC-0026VR27.docxPrefiled in the Senate on December 15, 2026Currently residing in the Senate Committee on Medical AffairsSummary: Human EmbryosHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/15/2026SenatePrefiled12/15/2026SenateReferred to Committee on Medical AffairsView the latest legislative information at the websiteVERSIONS OF THIS BILL12/15/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING CHAPTER 140 TO TITLE 44 SO AS TO PROHIBIT THE GENETIC MODIFICATION OF HUMAN EMBRYOS TO ALTER THE BIOLOGICAL SEX OF A HUMAN EMBRYO, TO CREATE PENALTIES, AND FOR OTHER PURPOSES. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Title 44 of the S.C. Code is amended by adding: CHAPTER 140 Genetic Modification of Human Embryos Section 44‑140‑10. No practitioner or facility shall knowingly perform, attempt to perform, or assist in the performance of genetic modification that alters the biological sex of a human embryo. Section 44‑140‑20. (A) A person who violates Section 44‑140‑10 is guilty of a felony and, upon conviction, must be fined not more than twenty thousand dollars or imprisoned not more than ten years, or both, and the person’s professional license must be revoked by the applicable licensing body. (B) Each alteration of the biological sex of a human embryo in violation of Section 44‑140‑10 shall constitute a separate offense for purposes of this chapter. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑

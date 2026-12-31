@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3104STATUS INFORMATIONGeneral BillSponsors: Rep. RutherfordDocument Path: LC-0067DG27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on Ways and MeansSummary: IRA deductionHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on Ways and MeansView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 12-6-1140, RELATING TO INCOME TAX DEDUCTIONS, SO AS TO ALLOW A DEDUCTION FOR CONTRIBUTIONS TO AND DISTRIBUTIONS FROM CERTAIN RETIREMENT PLANS. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Section 12-6-1140 of the S.C. Code is amended by adding: (16) contributions to and distributions from a qualified retirement plan that are not subject to a penalty for premature distribution. For purposes of this item, qualified retirement plans include those plans defined in Internal Revenue Code Sections 408 and 457. Amounts deducted pursuant to this section shall reduce the deduction allowed pursuant to Section 12-6-1170 in an equal amount. SECTION 2.  This act takes effect upon approval by the Governor and applies to income tax years beginning after 2026. ‑‑‑‑XX‑‑‑‑

@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3417STATUS INFORMATIONGeneral BillSponsors: Rep. GilliardDocument Path: LC-0168SA27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on Labor, Commerce and IndustrySummary: Air Conditioning UnitsHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on Labor, Commerce and IndustryView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 6-9-140 SO AS TO PROVIDE THAT ALL NEW RESIDENTIAL CONSTRUCTION MUST INCLUDE AIR CONDITIONING and heating UNITS; AND BY AMENDING SECTION 27-40-440, RELATING TO LANDLORD OBLIGATIONS, SO AS TO INCLUDE THAT LANDLORDS MUST PROVIDE AIR CONDITIONING and heating UNITS. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Chapter 9, Title 6 of the S.C. Code is amended by adding: Section 6-9-140. Beginning July 1, 2027, all new construction residential buildings including, but not limited to, houses and apartment buildings, must have air conditioning and heating units installed at the time of construction. SECTION 2.  Section 27-40-440(a) of the S.C. Code is amended by adding: (6) provide air conditioning and heating units and maintain the units in reasonably good and safe working order and condition. SECTION 3.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑

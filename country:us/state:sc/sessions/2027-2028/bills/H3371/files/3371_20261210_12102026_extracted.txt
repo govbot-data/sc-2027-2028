@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3371STATUS INFORMATIONGeneral BillSponsors: Rep. McDanielDocument Path: LC-0169VR27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on Ways and MeansSummary: Public AssistanceHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on Ways and MeansView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 43‑5‑250 SO AS TO EXEMPT INDIVIDUALS CONVICTED OF CERTAIN CRIMES FROM FEDERAL ELIGIBILITY RESTRICTIONS TO RECEIVE PUBLIC ASSISTANCE. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Article 1, Chapter 5, Title 43 of the S.C. Code is amended by adding: Section 43‑5‑250.  The State of South Carolina opts out of 21 U.S.C. Section 862a, which would make an otherwise eligible individual who has been convicted pursuant to state or federal law of certain drug‑related offenses identified in 21 U.S.C. Section 862a(a) ineligible for benefits under the Supplemental Nutrition Assistance Program and the Family Independence Program. In so doing, the State of South Carolina exempts any or all individuals domiciled in the State from application of 21 U.S.C. Section 862a. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑

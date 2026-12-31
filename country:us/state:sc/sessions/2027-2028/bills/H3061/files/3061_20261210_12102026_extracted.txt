@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3061STATUS INFORMATIONGeneral BillSponsors: Rep. PopeDocument Path: LC-0150VR27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on Medical, Military, Public and Municipal AffairsSummary: Medical BillingHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on Medical, Military, Public and Municipal AffairsView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 44‑7‑395 SO AS TO REQUIRE HOSPITALS AND OTHER MEDICAL PROVIDERS WHO HAVE PROVIDED SERVICES TO AN INSURED PATIENT FOR A PERSONAL INJURY TO INITIATE THE CLAIMS PROCESS WITH THE PATIENT’S PRIMARY HEALTH INSURER WITHIN A CERTAIN PERIOD OF TIME; AND FOR OTHER PURPOSES. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Article 3, Chapter 7, Title 44 of the S.C. Code is amended by adding: Section 44‑7‑395.  Hospitals, healthcare facilities, and other medical providers who have provided treatment or another service to an insured patient for a personal injury must initiate the claims process with the patient’s primary health insurer within thirty days of providing the treatment or service. Failure to submit the claim in accordance with this section constitutes a forfeiture of the provider’s right to reimbursement. Nothing in this section shall be construed to prevent a provider from seeking reimbursement from Medicare or Medicaid as permissible by law. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑
