@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3364STATUS INFORMATIONGeneral BillSponsors: Rep. HardeeDocument Path: LC-0145CM27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on JudiciarySummary: Emergency release of vehicle location informationHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on JudiciaryView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 23‑1‑260 SO AS TO PROVIDE COMPANIES THAT MAINTAIN IN‑VEHICLE SECURITY SYSTEMS FOR MOTOR VEHICLES MUST RELEASE VEHICLE LOCATION INFORMATION TO LAW ENFORCEMENT AGENCIES IN EMERGENCY SITUATIONS. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Chapter 1, Title 23 of the S.C. Code is amended by adding: Section 23‑1‑260.  Notwithstanding another provision of law to the contrary, OnStar and any other company that maintains an in‑vehicle security system for a motor vehicle must release vehicle location information to a law enforcement agency upon request in an emergency situation. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑
