@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3317STATUS INFORMATIONGeneral BillSponsors: Rep. LongDocument Path: LC-0024HA27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on Labor, Commerce and IndustrySummary: Remittances and Citizenship VerificationHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on Labor, Commerce and IndustryView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 34‑3‑120 SO AS TO REQUIRE FINANCIAL INSTITUTIONS TO VERIFY THAT INDIVIDUALS ARE CITIZENS OF THE UNITED STATES BEFORE WIRING OR REMITTING FUNDS TO FOREIGN COUNTRIES, AND TO EITHER REQUIRE A FEE OR PROHIBIT THE TRANSFER IF THE INDIVIDUAL IS NOT A UNITED STATES CITIZEN. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Article 1, Chapter 3, Title 34 of the S.C. Code is amended by adding: Section 34‑3‑120.  A financial institution shall verify if an individual is a citizen of the United States before wiring or remitting funds to a foreign country. If the individual is not a United States citizen, the financial institution shall either prohibit the transfer of funds or shall charge a fee of one thousand dollars which must be remitted to the general fund of the State. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑

@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/15/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterS. 157STATUS INFORMATIONGeneral BillSponsors: Senators Devine and ReichenbachDocument Path: LC-0168WAB27.docxPrefiled in the Senate on December 15, 2026Currently residing in the Senate Committee on EducationSummary: Youth suicide awareness and prevention training in schoolsHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/15/2026SenatePrefiled12/15/2026SenateReferred to Committee on EducationView the latest legislative information at the websiteVERSIONS OF THIS BILL12/15/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 59‑26‑110, RELATING TO MANDATORY TEACHER TRAINING IN YOUTH SUICIDE AWARENESS AND PREVENTION AS A CONDITION TO RENEWING THEIR CREDENTIALS, SO AS TO REQUIRE SUCH TRAINING FOR INDIVIDUALS EMPLOYED IN A KINDERGARTEN THROUGH TWELFTH GRADE SCHOOL OR AN INSTITUTION OF HIGHER EDUCATION. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Section 59‑26‑110(A) of the S.C. Code is amended to read: (A) Beginning with the 2013‑20142026‑2027 school yearSchool Year, the Department of Education shall require two hours of training in youth suicide awareness and prevention as a requirement for the renewal of credentials of individuals employed in a kindergarten, elementary school, middle school, secondary school, junior high school, or high school as defined in Section 59‑1‑150, or an institution of higher learning. The required training shall count toward the one hundred twenty renewal credits specified in Department of Education regulations for renewal of credentials. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑

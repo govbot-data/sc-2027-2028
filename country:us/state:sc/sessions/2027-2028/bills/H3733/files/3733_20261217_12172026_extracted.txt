@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/17/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3733STATUS INFORMATIONGeneral BillSponsors: Rep. WhiteDocument Path: LC-0011DG27.docxPrefiled in the House on December 17, 2026Currently residing in the House Committee on Ways and MeansSummary: Durable medical equipment exemptionHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/17/2026HousePrefiled12/17/2026HouseReferred to Committee on Ways and MeansView the latest legislative information at the websiteVERSIONS OF THIS BILL12/17/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 12‑36‑2120, RELATING TO SALES TAX EXEMPTION ON DURABLE MEDICAL EQUIPMENT, SO AS TO REMOVE CERTAIN REQUIREMENTS TO RECEIVE THE EXEMPTION. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Section 12-36-2120(74) of the S.C. Code is amended to read: (74) durable medical equipment and related supplies rented or sold, by prescription: (a) as defined under federal and state Medicaid or Medicare laws; and (b) which is paid directly by funds of this State or the United States under the Medicaid or Medicare programs, where state or federal law or regulation authorizing the payment prohibits the payment of the sales or use tax;  and (c)(b) sold by a provider who holds a South Carolina retail sales license; SECTION 2.  This act takes effect upon approval by the Governor and first applies to sales made after July 1, 2027. ‑‑‑‑XX‑‑‑‑

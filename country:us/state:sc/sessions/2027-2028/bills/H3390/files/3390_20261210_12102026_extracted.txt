@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3390STATUS INFORMATIONGeneral BillSponsors: Rep. PopeDocument Path: LC-0085DG27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on Ways and MeansSummary: Solicitor fundingHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on Ways and MeansView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 1‑7‑409 SO AS TO PROHIBIT A COUNTY FROM REDUCING ITS FUNDING FOR CIRCUIT SOLICITOR OPERATIONS. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Article 3, Chapter 7, Title 1 of the S.C. Code is amended by adding: Section 1‑7‑409. No county may appropriate funds for circuit solicitor operations in a fiscal year below the amount it funded in the immediate previous fiscal year. SECTION 2.  This act takes effect upon approval by the Governor and first applies to Fiscal Year 2027‑2028. ‑‑‑‑XX‑‑‑‑
