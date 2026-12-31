@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3427STATUS INFORMATIONGeneral BillSponsors: Rep. C. MitchellDocument Path: LC-0123SA27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on Ways and MeansSummary: Gross incomeHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on Ways and MeansView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 12‑6‑1120, RELATING TO GROSS INCOME, COMPUTATION OF GROSS INCOME, AND MODIFICATIONS TO GROSS INCOME FOR STATE INCOME TAX PURPOSES, SO AS TO EXCLUDE TIPS FROM THE COMPUTATION OF SOUTH CAROLINA GROSS INCOME, AND TO DEFINE TIPS. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Section 12‑6‑1120(3) of the S.C. Code is amended to read: (3) Reserved South Carolina gross income does not include tips received during the taxable year that are included on statements furnished to the recipient’s employer required by federal law. For the purposes of this item, “tips” are discretionary payments determined by a customer that an employee receives from the customer including, but not limited to, cash tips received directly from the customer and tips from a customer through electronic settlement or payment. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑

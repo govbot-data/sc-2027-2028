@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3418STATUS INFORMATIONGeneral BillSponsors: Rep. GilliardDocument Path: LC-0032SA27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on JudiciarySummary: Rental FeesHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on JudiciaryView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 27‑33‑60 SO AS TO PROVIDE THAT LANDLORDS MAY NOT IMPOSE MANDATORY FEES IN ADDITION TO A TENANT’S RENT. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Chapter 33, Title 27 of the S.C. Code is amended by adding: Section 27‑33‑60.  A landlord located in this State may not impose mandatory fees including, but not limited to, application fees, administrative fees, tenant liability insurance fees, trash and recycling fees, pest control fees, fees for common areas, amenity fees, or parking fees in addition to a tenant’s monthly rent. All optional fees must be disclosed at the time the lease is signed by the tenant and may not increase during the lease period. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑
