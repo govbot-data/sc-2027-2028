@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/15/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterS. 216STATUS INFORMATIONGeneral BillSponsors: Senator StubbsDocument Path: SR-0027CEM27.docxPrefiled in the Senate on December 15, 2026Currently residing in the Senate Committee on JudiciarySummary: Public Meeting RequirmentsHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/15/2026SenatePrefiled12/15/2026SenateReferred to Committee on JudiciaryView the latest legislative information at the websiteVERSIONS OF THIS BILL12/15/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 30‑4‑95 SO AS TO PROMOTE PUBLIC ACCESS TO PUBLIC BODIES BY REQUIRING LIVESTREAM OR ALTERNATE ELECTRONIC MEANS OF TRANSMISSION OF MEETINGS, AND TO REQUIRE THE PROVISIONS OF THIS ACT TO BE IMPLEMENTED BEFORE JANUARY 1, 2028. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Chapter 4, Title 30 of the S.C. Code is amended by adding: Section 30‑4‑95. (A) All public bodies must make reasonable efforts to ensure the entirety of all meetings subject to the provisions of the South Carolina Freedom of Information Act are open and accessible to the public and also available by means of live video and audio electronic access, hereafter referred to as livestream access, except during a lawful executive session. (B) If a public body cannot provide such livestream access to the public despite making reasonable efforts to restore livestream access during the meeting, then it must make a clear audio and video recording of the meeting in its entirety available on its website as soon as practicable and in no more than seven days after the meeting. SECTION 2.  The provisions of this act must be implemented by January 1, 2028. SECTION 3.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑

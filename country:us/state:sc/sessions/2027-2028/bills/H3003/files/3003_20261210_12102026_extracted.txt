@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3003STATUS INFORMATIONGeneral BillSponsors: Rep. C. MitchellDocument Path: LC-0060AHB27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on JudiciarySummary: Parental and Filial Consortium ClaimsHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on JudiciaryView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 15‑75‑30 SO AS TO PERMIT PARENTAL AND FILIAL CONSORTIUM CLAIMS. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Chapter 75, Title 15 of the S.C. Code is amended by adding: Section 15‑75‑30.  (A) An unemancipated minor may maintain an action for damages from an intentional or tortious violation of the right to the companionship, aid, society, and services of his parent. Provided that such action shall not include any damages recovered prior thereto by the injured parent. (B) A parent or legal guardian of an unemancipated minor child may maintain an action for damages from an intentional or tortious violation of the right to companionship, aid, society, and services of his unemancipated minor.  Provided that such action shall not include any damages recovered prior thereto by the injured unemancipated minor. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑

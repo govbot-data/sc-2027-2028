@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3609STATUS INFORMATIONGeneral BillSponsors: Rep. GilliamDocument Path: LC-0073SA27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on Education and Public WorksSummary: Military Installation ChildcareHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on Education and Public WorksView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY AMENDING SECTION 63‑13‑810, RELATING TO REGISTRATION REQUIRED FOR FAMILY CHILDCARE HOMES, SO AS TO PROVIDE FOR CERTAIN EXEMPTIONS FOR CHILDCARE PROVIDERS ON MILITARY INSTALLATIONS. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Section 63‑13‑810 of the S.C. Code is amended by adding: (D) Notwithstanding any other provisions of law, a childcare provider on a military installation or a facility licensed or certified as a family childcare provider by the Department of Defense, a branch of the United States Department of Defense, or the United States Coast Guard is exempt from the requirements of this article. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑

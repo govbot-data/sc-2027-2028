@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3258STATUS INFORMATIONGeneral BillSponsors: Rep. GrantDocument Path: LC-0009SA27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on Ways and MeansSummary: SC State FundingHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on Ways and MeansView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS to PROVIDE THAT THE GENERAL ASSEMBLY SHALL CREATE A FUNDING SCHEDULE TO ENSURE THAT SOUTH CAROLINA STATE UNIVERSITY RECEIVES THE FIVE HUNDRED MILLION DOLLARS IT IS OWED BY THE STATE. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Before January 1, 2028, the General Assembly shall create a funding schedule to ensure that South Carolina State University receives the five hundred million dollars that it is owed by the State due to systemic underfunding for decades. All money owed will be remitted to the university by January 1, 2038. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑
