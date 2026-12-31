@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3521STATUS INFORMATIONGeneral BillSponsors: Rep. GarvinDocument Path: LC-0124CM27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on JudiciarySummary: Inmate voting rightsHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on JudiciaryView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 24‑3‑185 SO AS TO PROVIDE THE DEPARTMENT OF CORRECTIONS SHALL PROVIDE INMATES CERTAIN INFORMATION REGARDING THE RESTORATION OF THEIR VOTING RIGHTS UPON THEIR RELEASE FROM CUSTODY. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Article 1, Chapter 3, Title 24 of the S.C. Code is amended by adding: Section 24‑3‑185.  Before his release from custody, the Department of Corrections shall provide an inmate in writing the process to have his voting rights restored. The department also shall provide the inmate: (1)   a voter registration form with written instructions for returning the form by mail; and (2)   written information regarding registering to vote in person and electronically. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑

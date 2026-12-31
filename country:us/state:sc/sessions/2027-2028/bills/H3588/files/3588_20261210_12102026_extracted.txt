@@ -1,0 +1,10 @@
+Title: 
+Official Title: 
+Source: versions - 12/10/2026
+Media Type: text/html
+Extracted With: BeautifulSoup html.parser
+Extractor Version: beautifulsoup4 4.15.0, Python 3.11.18
+
+================================================================================
+
+South Carolina General Assembly127th Session, 2027-2028Download This Bill in Microsoft Word FormatIndicates Matter StrickenIndicates New MatterH. 3588STATUS INFORMATIONGeneral BillSponsors: Rep. GrantDocument Path: LC-0012CM27.docxPrefiled in the House on December 10, 2026Currently residing in the House Committee on Agriculture, Natural Resources & Environmental AffairsSummary: Food inspection ratingsHISTORY OF LEGISLATIVE ACTIONSDateBodyAction Description with journal page number12/10/2026HousePrefiled12/10/2026HouseReferred to Committee on Agriculture, Natural Resources & Environmental AffairsView the latest legislative information at the websiteVERSIONS OF THIS BILL12/10/2026 A bill TO AMEND THE SOUTH CAROLINA CODE OF LAWS BY ADDING SECTION 46‑57‑80 SO AS TO PROVIDE FOR THE DISCLOSURE OF FOOD INSPECTION REPORTS BY ONLINE FOOD DELIVERY ENTITIES, AND TO PROVIDE PENALTIES. Be it enacted by the General Assembly of the State of South Carolina: SECTION 1.  Chapter 57, Title 46 of the S.C. Code is amended by adding: Section 46‑57‑80.  Restaurants and restaurant food delivery entities must disclose on their online menus the current food inspection reports for restaurants whose meals are sold for delivery. The department must impose a civil penalty upon a restaurant or food delivery entity that violates this section of not more than five hundred dollars per violation. SECTION 2.  This act takes effect upon approval by the Governor. ‑‑‑‑XX‑‑‑‑
