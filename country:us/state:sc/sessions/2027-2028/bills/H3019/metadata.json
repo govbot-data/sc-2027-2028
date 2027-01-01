@@ -88,6 +88,7 @@
     "logs_latest_update": "2026-12-31T10:30:47Z",
     "text_extraction_latest_update": "2026-12-31T10:40:38.662129Z",
     "text_extraction_from_logs_update": "2026-12-31T10:30:47Z",
-    "text_extraction_from_content_update": ""
+    "text_extraction_from_content_update": "",
+    "substance_rebuild": "sc:2027-01-01-sc-settings"
   }
 }
