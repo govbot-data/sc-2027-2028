@@ -33,7 +33,7 @@
       }
     },
     {
-      "description": "Referred to Committee on Judiciary",
+      "description": "Referred to Committee on Labor, Commerce and Industry",
       "date": "2026-12-15",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -45,7 +45,7 @@
       }
     },
     {
-      "description": "Referred to Committee on Labor, Commerce and Industry",
+      "description": "Referred to Committee on Judiciary",
       "date": "2026-12-15",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [

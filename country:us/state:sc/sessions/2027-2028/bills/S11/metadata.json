@@ -33,7 +33,7 @@
       }
     },
     {
-      "description": "Referred to Committee on Judiciary",
+      "description": "Referred to Committee on Medical Affairs",
       "date": "2026-12-15",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
@@ -45,7 +45,7 @@
       }
     },
     {
-      "description": "Referred to Committee on Medical Affairs",
+      "description": "Referred to Committee on Judiciary",
       "date": "2026-12-15",
       "organization_id": "~{\"classification\": \"upper\"}",
       "classification": [
